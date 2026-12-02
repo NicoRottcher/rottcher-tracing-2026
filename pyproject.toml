@@ -1,0 +1,48 @@
+[project]
+name = "rottcher-tracing"
+version = "0.1.0"
+description = "Analysis and plotting routines for Ir tracing in membrane (ESRF publication)"
+readme = "README.md"
+authors = [
+    { name = "n.roettcher", email = "n.roettcher@fz-juelich.de" },
+]
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib==3.9.4",
+    "numpy==2.1.2",
+    "pandas==2.3.3",
+    "pyyaml>=6.0",
+    "pyarrow>=15.0",
+    "requests>=2.31",
+    "scipy==1.14.1",
+    "cmcrameri>=1.9",
+    "roman>=5.2",
+    "h5py>=3.16.0",
+    "trimesh>=4.12.2",
+    "cascadio>=0.0.17",
+    "rtree>=1.4.1",
+    "networkx>=3.6.1",
+    "pyrender>=0.1.45",
+    "openpyxl>=3.1.5",
+    "ipykernel>=7.2.0",
+    "jupyter>=1.1.1",
+    "pandas-stubs~=2.3.3",
+    "ipympl==0.10.0",
+    "scipy-stubs~=1.14.1",
+    "hdf5plugin==6.0.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.11.7,<0.12.0"]
+build-backend = "uv_build"
+
+[tool.uv]
+package = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 100
+src = ["src"]

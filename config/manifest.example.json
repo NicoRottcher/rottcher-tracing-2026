@@ -1,0 +1,12 @@
+{
+  "name": "rottcher-tracing-processed-data",
+  "version": "v1.0.0",
+  "software_release": "https://github.com/REPLACE_ORG/rottcher-tracing-2026/releases/tag/v1.0.0",
+  "files": [
+    {
+      "path": "processed/traces.parquet",
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "size_bytes": 0
+    }
+  ]
+}

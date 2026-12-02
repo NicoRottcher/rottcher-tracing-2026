@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "rottcher-tracing"
+version: 0.1.0
+license: MIT
+authors:
+  - family-names: Roettcher
+    given-names: Nico
+    email: n.roettcher@fz-juelich.de
+repository-code: "https://github.com/NicoRottcher/rottcher-tracing-2026"
+doi: 10.5281/zenodo.20341102
+date-released: 2026-12-02
+keywords:
+  - membrane
+  - iridium
+  - synchrotron
+  - ESRF
+preferred-citation:
+  type: article
+  title: "Tracing Dissolved Iridium in Proton Exchange Membrane Water Electrolysis Using Operando Hard-X-Ray Fluorescence"
+  authors:
+    - family-names: Roettcher
+      given-names: Nico
+  year: 2026
+  journal: "Advanced Science"
+references:
+  - type: data
+    title: "ESRF raw measurement data"
+    doi: 10.15151/ESRF-DC-2434918683
+    notes: "Canonical raw data; obtain via ESRF data repository"
+  - type: data
+    title: "Processed and interim analysis data (v1.0.0)"
+    doi: 10.5281/zenodo.20341103
+    notes: "Companion Zenodo deposit for release v1.0.0"

@@ -1,0 +1,19 @@
+# Copy to config/paths.yaml for local overrides (paths.yaml is gitignored).
+#
+# Paths are relative to the repository root unless absolute.
+
+data_root: data
+outputs_root: outputs
+
+# Zenodo processed-data release (update on each vX.Y.Z tag)
+zenodo:
+  record_id: "0000000"  # replace with Zenodo record ID
+  version: "v1.0.0"
+  # Direct download URL for the archive (record files API or published .zip link)
+  download_url: "https://zenodo.org/records/0000000/files/rottcher-tracing-data-v1.0.0.zip?download=1"
+  manifest_path: manifest.json
+
+# ESRF raw data (canonical source — do not duplicate in this repository)
+esrf:
+  doi: "10.5281/zenodo.XXXXXXX"  # replace with ESRF data repository DOI
+  landing_page: "https://data.esrf.fr/..."  # replace with dataset landing page

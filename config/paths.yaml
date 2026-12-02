@@ -1,0 +1,20 @@
+# Paths are relative to the repository root unless absolute.
+
+data_root: data
+
+# Zenodo processed-data release (update on each vX.Y.Z tag)
+zenodo:
+  repo_type: zenodo
+  record_id: "20341103"  # replace with Zenodo record ID
+  version: "v1.0.0"
+  name: "rottcher-tracing-2026-data"
+  # Direct download URL for the archive (record files API or published .zip link)
+  download_url: "https://zenodo.org/records/20341103/files/rottcher_2026_tracing_data.zip?download=1"
+  manifest_path: manifest.json
+
+# ESRF raw data (canonical source — do not duplicate in this repository)
+esrf:
+  repo_type: esrf
+  doi: "10.15151/ESRF-DC-2434918683"
+  landing_page: "https://doi.org/10.15151/ESRF-DC-2434918683"
+
