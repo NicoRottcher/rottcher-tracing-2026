@@ -2,7 +2,7 @@
 
 This is the accompanying code repository for the research article: 
 Nico C. Röttcher, Lukas Löttert, Michael Buchhorn, Martha Y. Stando, Yi-Hsuan Wu, Andreas Körner, Simon Thiele, Karl J.J. Mayrhofer, Andreas Hutzler, Serhiy Cherevko, Dominik Dworschak,Jakub Drnec, Anna T.S. Freiberg,
-*Tracing Dissolved Iridium in Proton Exchange Membrane Water Electrolysis Using Operando Hard-X-Ray Fluorescence*, **2026**, _accepted_.
+*Tracing Dissolved Iridium in Proton Exchange Membrane Water Electrolysis Using Operando Hard-X-Ray Fluorescence*, **2026**, _Advanced Science_.
 
 It contains:
 - Script to fetch raw data from corresponding Zenodo data repository
