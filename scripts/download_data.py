@@ -23,14 +23,14 @@ def main( argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
-    if args.repo_type == 'zenodo':
+    if args.repo == 'zenodo':
         return download_zenodo(
             url=args.url,
             skip_verify=args.skip_verify,
             yaml_config_name=args.repo
         )
-    elif args.repo_type == 'esrf':
-        yaml = load_repo_config()
+    elif args.repo == 'esrf':
+        yaml = load_repo_config('esrf')
         doi = yaml.get("doi", "(not configured)")
         landing = yaml.get("landing_page", "(not configured)")
 

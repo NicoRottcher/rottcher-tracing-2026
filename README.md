@@ -43,11 +43,14 @@ uv run jupyter lab
 
 ### Download data repository
 
-Downloads data from corresponding Zenodo repository to fetch raw and processed data. This does not include the full 2D-WAXS images, for this refer to the ESRF data repository [10.15151/ESRF-DC-2434918683](https://doi.org/10.15151/ESRF-DC-2434918683)  
+Downloads data from corresponding Zenodo repository to fetch raw and processed data, required to regenerate the published figures. 
 ```bash
-uv run python scripts/download_data.py
+uv run python scripts/download_data.py --repo zenodo
 ```
-
+To download the 2D-WAXS images not included in the data repository, download the raw data from the respective ESRF repo:
+```bash
+uv run python scripts/download_data.py --repo esrf
+```
 
 ## Data pipeline
 
